@@ -1,3 +1,12 @@
+# 加了个设置界面
+
+其他没改至于能不能兼容应当自行测试 26.3版本可以用，但是也不等于兼容所有mod 修改日期为【2026年12月7日】
+
+原作者和[原项目](https://github.com/Mai-xiyu/OneKeyMiner)点击直达
+
+以下是原来的内容。
+---
+
 # OneKeyMiner
 
 <p align="center">
